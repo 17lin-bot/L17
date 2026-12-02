@@ -22,14 +22,14 @@ export const HeroThreeScene: React.FC = () => {
     container.appendChild(renderer.domElement);
 
     // Lighting
-    const ambientLight = new THREE.AmbientLight(0xffffff, 0.8);
+    const ambientLight = new THREE.AmbientLight(0xffffff, 1.4);
     scene.add(ambientLight);
 
-    const pointLight1 = new THREE.PointLight(0x00f0ff, 3, 50);
+    const pointLight1 = new THREE.PointLight(0x06b6d4, 3.2, 50);
     pointLight1.position.set(5, 5, 5);
     scene.add(pointLight1);
 
-    const pointLight2 = new THREE.PointLight(0x8a2be2, 3, 50);
+    const pointLight2 = new THREE.PointLight(0x7c3aed, 2.8, 50);
     pointLight2.position.set(-5, -4, 3);
     scene.add(pointLight2);
 
@@ -38,10 +38,11 @@ export const HeroThreeScene: React.FC = () => {
 
     const geom = new THREE.IcosahedronGeometry(2.2, 1);
     const mat = new THREE.MeshPhongMaterial({
-      color: 0x111319,
-      emissive: 0x0a1020,
-      specular: 0x00f0ff,
-      shininess: 100,
+      color: 0xe0f2fe,
+      emissive: 0xcffafe,
+      emissiveIntensity: 0.35,
+      specular: 0x0891b2,
+      shininess: 110,
       flatShading: true,
       transparent: true,
       opacity: 0.85,
@@ -50,25 +51,25 @@ export const HeroThreeScene: React.FC = () => {
     group.add(mesh);
 
     const wireMat = new THREE.MeshBasicMaterial({
-      color: 0x00f0ff,
+      color: 0x0891b2,
       wireframe: true,
       transparent: true,
-      opacity: 0.35,
+      opacity: 0.45,
     });
     const wireMesh = new THREE.Mesh(geom, wireMat);
     wireMesh.scale.set(1.002, 1.002, 1.002);
     group.add(wireMesh);
 
     // Floating kinetic particle rings
-    const ringGeom = new THREE.TorusGeometry(3.2, 0.02, 16, 100);
-    const ringMat = new THREE.MeshBasicMaterial({ color: 0x8a2be2, transparent: true, opacity: 0.6 });
+    const ringGeom = new THREE.TorusGeometry(3.2, 0.025, 16, 100);
+    const ringMat = new THREE.MeshBasicMaterial({ color: 0x7c3aed, transparent: true, opacity: 0.55 });
     const ring = new THREE.Mesh(ringGeom, ringMat);
     ring.rotation.x = Math.PI / 3;
     group.add(ring);
 
     const ring2 = new THREE.Mesh(
-      new THREE.TorusGeometry(3.6, 0.015, 16, 100),
-      new THREE.MeshBasicMaterial({ color: 0x00f0ff, transparent: true, opacity: 0.4 })
+      new THREE.TorusGeometry(3.6, 0.02, 16, 100),
+      new THREE.MeshBasicMaterial({ color: 0x0891b2, transparent: true, opacity: 0.45 })
     );
     ring2.rotation.y = Math.PI / 4;
     group.add(ring2);

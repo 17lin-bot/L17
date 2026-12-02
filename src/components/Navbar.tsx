@@ -1,5 +1,6 @@
 import React, { useState } from 'react';
 import { PageType } from '../types';
+import avatarImg from '../assets/123.jpg';
 
 interface NavbarProps {
   currentPage: PageType;
@@ -24,7 +25,7 @@ export const Navbar: React.FC<NavbarProps> = ({ currentPage, onNavigate }) => {
   };
 
   return (
-    <header className="fixed top-0 w-full z-50 bg-surface-container-lowest/80 backdrop-blur-xl shadow-[0_1px_8px_rgba(0,0,0,0.4)] border-b border-surface-container-high/40">
+    <header className="fixed top-0 w-full z-50 bg-surface-container-lowest/85 backdrop-blur-xl shadow-[0_1px_12px_rgba(15,23,42,0.06)] border-b border-surface-container-high/60">
       <div className="h-20 w-full px-4 md:px-margin-desktop flex items-center justify-between">
         {/* Brand Monogram */}
         <button 
@@ -32,13 +33,13 @@ export const Navbar: React.FC<NavbarProps> = ({ currentPage, onNavigate }) => {
           className="flex items-center gap-space-md text-left focus:outline-none group"
         >
           <img
-            alt="Kaizen Studio Monogram Logo"
+            alt="林毓庭 LIN Monogram Logo"
             className="h-8 w-auto object-contain transition-transform duration-300 group-hover:scale-105"
             src="https://lh3.googleusercontent.com/aida/ALJJyrB_X7IowaSVZSkmTr-Rh4S4gmZOaUK-KZq1DiD5QsOoFUdn4dDxz572xw07CitdKC-Ev-FutvwRNqSwF8SC78iWZ2MRPAANVZScZOHB91iNycZmJQJL2O1AEG27SfqGjFoRjrjPbUFgx9Wq6jEBQPDQ2bca7ZSkSNjpwpV2hQerS5d_MItwVe26RjTxJUNQmYqdlVREgwQKxDIgJO7p3NrsPky9-NDKKikHxtBWJ3En"
           />
           <div className="flex flex-col">
             <span className="font-headline-sm text-headline-sm tracking-tight text-on-surface uppercase group-hover:text-primary transition-colors">
-              Kaizen Studio
+              林毓庭 LIN
             </span>
             <span className="font-label-mono text-label-mono text-on-surface-variant uppercase">
               2D / 3D Visual Atelier
@@ -56,7 +57,7 @@ export const Navbar: React.FC<NavbarProps> = ({ currentPage, onNavigate }) => {
                 onClick={() => handleNavClick(link.path)}
                 className={`px-space-md py-space-sm rounded-lg transition-all text-body-md font-body-md ${
                   isActive
-                    ? 'bg-surface-container-highest text-primary font-bold shadow-[0_0_12px_rgba(0,240,255,0.25)]'
+                    ? 'bg-surface-container text-primary font-bold shadow-[0_0_12px_rgba(8,145,178,0.18)]'
                     : 'text-on-surface-variant hover:text-on-surface hover:bg-surface-container-high'
                 }`}
               >
@@ -76,9 +77,9 @@ export const Navbar: React.FC<NavbarProps> = ({ currentPage, onNavigate }) => {
           </div>
           <div className="h-8 w-px bg-surface-container-highest mx-space-xs hidden sm:block"></div>
           <img
-            alt="Kaizen Profile"
-            className="w-8 h-8 rounded-full object-cover ring-1 ring-surface-variant ring-offset-2 ring-offset-background"
-            src="https://lh3.googleusercontent.com/aida-public/AB6AXuD3jSKugiXvDx7jGflCPm9MAJLEEvLBhkGAnLiT3wa3-Esj8PWc99uwT5e3mAjML1AhWPyupb0g8OK2qzt9uFbkxGJWUuduF2vmgO00k-0RX_neukAmdFywJqXuDAegwSzYC3oIS4YS4Qpl6ZNjqLskGseMXc7i3nPXvN82wXLqU9tqTu7-4HOFzCil6mj4glsRwKw_MuDOhp7yQ5PJzM-dBV3ShLmV_BzzCmsaatE"
+            alt="林毓庭 LIN Profile"
+            className="w-8 h-8 rounded-full object-cover object-top ring-1 ring-surface-variant ring-offset-2 ring-offset-background"
+            src={avatarImg}
           />
 
           {/* Mobile Menu Button */}

@@ -142,7 +142,7 @@ export const ContactForm: React.FC = () => {
       {/* Alert Banner / Toast Notification */}
       {submitStatus === 'success' && (
         <div className="p-space-md rounded-lg flex items-start gap-space-md bg-secondary-container/40 text-on-surface shadow-xl border border-primary-container/30">
-          <span className="material-symbols-outlined text-2xl mt-0.5 text-primary-container">
+          <span className="material-symbols-outlined text-2xl mt-0.5 text-primary">
             check_circle
           </span>
           <div className="flex flex-col">
@@ -210,7 +210,7 @@ export const ContactForm: React.FC = () => {
               }`}
             />
             {touched.name && !errors.name && (
-              <span className="material-symbols-outlined absolute right-3 top-3 text-primary-container text-lg">
+              <span className="material-symbols-outlined absolute right-3 top-3 text-primary text-lg">
                 check_circle
               </span>
             )}
@@ -244,7 +244,7 @@ export const ContactForm: React.FC = () => {
               }`}
             />
             {touched.email && !errors.email && (
-              <span className="material-symbols-outlined absolute right-3 top-3 text-primary-container text-lg">
+              <span className="material-symbols-outlined absolute right-3 top-3 text-primary text-lg">
                 check_circle
               </span>
             )}
@@ -356,11 +356,11 @@ export const ContactForm: React.FC = () => {
           <button
             type="submit"
             disabled={submitting}
-            className="w-full sm:w-auto px-space-xl py-space-md rounded-lg bg-gradient-to-r from-primary-container to-primary text-on-primary-container font-headline-sm text-headline-sm uppercase tracking-wider flex items-center justify-center gap-space-sm shadow-[0_0_20px_rgba(0,240,255,0.3)] hover:shadow-[0_0_30px_rgba(0,240,255,0.5)] transition-all cursor-pointer disabled:opacity-50 disabled:cursor-not-allowed group"
+            className="w-full sm:w-auto px-space-xl py-space-md rounded-lg bg-gradient-to-r from-primary to-primary-fixed text-on-primary font-headline-sm text-headline-sm uppercase tracking-wider flex items-center justify-center gap-space-sm shadow-[0_8px_24px_rgba(8,145,178,0.28)] hover:shadow-[0_10px_30px_rgba(8,145,178,0.42)] transition-all cursor-pointer disabled:opacity-50 disabled:cursor-not-allowed group"
           >
             {submitting ? (
               <>
-                <svg className="animate-spin -ml-1 mr-2 h-5 w-5 text-on-primary-container" fill="none" viewBox="0 0 24 24">
+                <svg className="animate-spin -ml-1 mr-2 h-5 w-5 text-on-primary" fill="none" viewBox="0 0 24 24">
                   <circle className="opacity-25" cx="12" cy="12" r="10" stroke="currentColor" strokeWidth="4"></circle>
                   <path className="opacity-75" fill="currentColor" d="M4 12a8 8 0 018-8V0C5.373 0 0 5.373 0 12h4zm2 5.291A7.962 7.962 0 014 12H0c0 3.042 1.135 5.824 3 7.938l3-2.647z"></path>
                 </svg>

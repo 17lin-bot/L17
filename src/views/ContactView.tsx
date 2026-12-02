@@ -105,14 +105,14 @@ export const ContactView: React.FC = () => {
                   </button>
                   <a
                     className="flex items-center gap-space-xs px-space-md py-space-sm rounded-lg bg-surface-container-high hover:bg-surface-container-highest text-on-surface-variant hover:text-on-surface transition-all"
-                    href="mailto:contact@kaizenstudio.design?subject=Kaizen%20Studio%20Commission%20Inquiry"
+                    href="mailto:contact@kaizenstudio.design?subject=%E6%9E%97%E6%AF%93%E5%BA%AD%20LIN%20Commission%20Inquiry"
                   >
                     <span className="material-symbols-outlined text-base">open_in_new</span>
                     <span className="font-label-mono text-label-mono uppercase">Mailto Client</span>
                   </a>
                 </div>
                 {copied && (
-                  <p className="font-label-mono text-label-mono text-primary-container animate-fade-in flex items-center gap-1">
+                  <p className="font-label-mono text-label-mono text-primary animate-fade-in flex items-center gap-1">
                     <span className="material-symbols-outlined text-sm">verified</span> 已複製至剪貼簿！隨時貼上傳送。
                   </p>
                 )}
@@ -135,7 +135,7 @@ export const ContactView: React.FC = () => {
                   target="_blank"
                 >
                   <div className="flex items-center gap-space-md">
-                    <div className="w-10 h-10 rounded-lg bg-surface-container-highest flex items-center justify-center text-primary-container group-hover:scale-110 transition-transform">
+                    <div className="w-10 h-10 rounded-lg bg-surface-container-highest flex items-center justify-center text-primary group-hover:scale-110 transition-transform">
                       <span className="material-symbols-outlined text-xl">camera</span>
                     </div>
                     <div className="flex flex-col">
@@ -234,7 +234,7 @@ export const ContactView: React.FC = () => {
               <div className="grid grid-cols-2 gap-space-sm pt-space-xs font-label-mono text-label-mono text-on-surface-variant">
                 <div className="flex flex-col p-space-sm rounded bg-surface-container border border-surface-container-highest">
                   <span className="text-on-surface">Octane / Unreal 5.4</span>
-                  <span className="text-primary-container">Raytracing Ready</span>
+                  <span className="text-primary font-semibold">Raytracing Ready</span>
                 </div>
                 <div className="flex flex-col p-space-sm rounded bg-surface-container border border-surface-container-highest">
                   <span className="text-on-surface">Response SLA</span>
@@ -247,10 +247,10 @@ export const ContactView: React.FC = () => {
             <div className="relative rounded-xl overflow-hidden shadow-xl h-52 group border border-surface-container-highest">
               <img
                 className="w-full h-full object-cover transition-transform duration-700 group-hover:scale-105"
-                alt="Kaizen Studio desk in Taipei"
+                alt="林毓庭 LIN desk in Taipei"
                 src="https://lh3.googleusercontent.com/aida-public/AB6AXuASLJiJPGTleVgiV3WjliJ-XxTb_2CHz-LiGAQoktX9Rw4ffPjWugb6xct3fB0ia6Y94ylN8m7EIPgRGakkQ1u8RjkXp03axT6d3-sMk83S3JdNyWGG9qRZGu4Y8o2ngQDceyrbo_0Kq06zhmgbSdjsl9fyWtIiKvkELxJwqthag8fFZpLyYjJS7cTHNYcZhwLw6LPa8JTuP1Zr7JEzqudV5UVe-dvLX2oAdXSBywY"
               />
-              <div className="absolute inset-0 bg-gradient-to-t from-surface-container-lowest via-surface-container-lowest/40 to-transparent flex flex-col justify-end p-space-md">
+              <div className="absolute inset-0 bg-gradient-to-t from-surface-container-lowest via-surface-container-lowest/85 to-transparent flex flex-col justify-end p-space-md">
                 <span className="font-label-caps text-label-caps text-primary uppercase">Atelier HQ • Taipei Physical Lab</span>
                 <span className="font-body-sm text-body-sm text-on-surface">Cross-disciplinary generative pipelines &amp; bespoke CGI engineering.</span>
               </div>

@@ -1,6 +1,6 @@
-# Kaizen Studio — 2D & 3D Visual Atelier
+# 林毓庭 LIN — 2D & 3D Visual Atelier
 
-Kaizen Studio 是專注於 2D 平面設計、前衛動態視覺與次世代 3D 空間藝術的創作者個人官方展示網站。本專案以 **React 18**、**TypeScript** 與 **Tailwind CSS** 為核心，完全忠實復原並模組化重構 **Stitch (Obsidian Lumina)** 設計系統與視覺規格。
+林毓庭 LIN 是專注於 2D 平面設計、前衛動態視覺與次世代 3D 空間藝術的創作者個人官方展示網站。本專案以 **React 18**、**TypeScript** 與 **Tailwind CSS** 為核心，完全忠實復原並模組化重構 **Stitch (Obsidian Lumina)** 設計系統與視覺規格。
 
 ---
 

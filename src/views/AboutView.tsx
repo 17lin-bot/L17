@@ -1,6 +1,7 @@
 import React from 'react';
 import { MILESTONES } from '../data/portfolioData';
 import { PageType } from '../types';
+import avatarImg from '../assets/123.jpg';
 
 interface AboutViewProps {
   onNavigate: (page: PageType) => void;
@@ -19,17 +20,16 @@ export const AboutView: React.FC<AboutViewProps> = ({ onNavigate }) => {
             {/* Left: Portrait Frame & Cyber Glass Halo */}
             <div className="lg:col-span-5 relative group max-w-md mx-auto lg:max-w-none">
               <div className="absolute -inset-1.5 bg-gradient-to-tr from-secondary via-primary-container/40 to-transparent rounded-full opacity-60 blur-xl group-hover:opacity-100 group-hover:blur-2xl transition-all duration-700"></div>
-              <div className="relative aspect-square w-full rounded-full overflow-hidden bg-surface-container-lowest shadow-[0_20px_50px_rgba(0,0,0,0.85)] border border-surface-container-highest">
+              <div className="relative aspect-square w-full rounded-full overflow-hidden bg-surface-container-lowest shadow-[0_20px_50px_rgba(15,23,42,0.14)] border border-surface-container-highest">
                 <img
-                  alt="Creative Designer Portrait"
-                  className="w-full h-full object-cover grayscale contrast-125 hover:grayscale-0 transition-all duration-700 scale-100 hover:scale-105"
-                  src="https://lh3.googleusercontent.com/aida-public/AB6AXuD3jSKugiXvDx7jGflCPm9MAJLEEvLBhkGAnLiT3wa3-Esj8PWc99uwT5e3mAjML1AhWPyupb0g8OK2qzt9uFbkxGJWUuduF2vmgO00k-0RX_neukAmdFywJqXuDAegwSzYC3oIS4YS4Qpl6ZNjqLskGseMXc7i3nPXvN82wXLqU9tqTu7-4HOFzCil6mj4glsRwKw_MuDOhp7yQ5PJzM-dBV3ShLmV_BzzCmsaatE"
+                  alt="林毓庭 LIN 大頭照"
+                  className="w-full h-full object-cover object-top transition-all duration-700 scale-100 hover:scale-105"
+                  src={avatarImg}
                 />
-                <div className="absolute inset-0 bg-gradient-to-t from-surface-container-lowest via-transparent to-transparent opacity-40"></div>
               </div>
 
               {/* Floating Telemetry Capsule */}
-              <div className="absolute -bottom-4 right-4 md:right-8 bg-surface-container-high/90 backdrop-blur-xl px-space-md py-space-sm rounded-full shadow-[0_10px_30px_rgba(0,0,0,0.6)] flex items-center gap-space-sm border border-surface-container-highest">
+              <div className="absolute -bottom-4 right-4 md:right-8 bg-surface-container-lowest/95 backdrop-blur-xl px-space-md py-space-sm rounded-full shadow-[0_10px_30px_rgba(15,23,42,0.12)] flex items-center gap-space-sm border border-surface-container-highest">
                 <span className="w-2 h-2 rounded-full bg-primary-container animate-ping"></span>
                 <span className="font-label-mono text-label-mono text-primary tracking-wider uppercase">
                   ARCHETYPE: 2D/3D DIR
@@ -106,7 +106,7 @@ export const AboutView: React.FC<AboutViewProps> = ({ onNavigate }) => {
           {/* Philosophy Card 1 */}
           <div className="md:col-span-4 bg-surface-container-low hover:bg-surface-container p-space-lg rounded-xl shadow-lg transition-all duration-300 flex flex-col justify-between group border border-surface-container-highest">
             <div>
-              <div className="w-10 h-10 rounded-lg bg-surface-container-highest flex items-center justify-center text-primary-container mb-space-md group-hover:scale-110 transition-transform">
+              <div className="w-10 h-10 rounded-lg bg-surface-container-highest flex items-center justify-center text-primary mb-space-md group-hover:scale-110 transition-transform">
                 <span className="material-symbols-outlined text-headline-sm">architecture</span>
               </div>
               <span className="font-label-mono text-label-mono text-on-surface-variant block mb-space-xs">
@@ -263,7 +263,7 @@ export const AboutView: React.FC<AboutViewProps> = ({ onNavigate }) => {
                 <div className="flex-1">
                   <div className="flex items-center gap-space-sm mb-space-xs">
                     {item.isCurrent && (
-                      <span className="px-space-xs py-0.5 rounded bg-primary-container/20 text-primary-container font-label-caps text-label-caps border border-primary-container/40">
+                      <span className="px-space-xs py-0.5 rounded bg-primary-container/25 text-primary font-label-caps text-label-caps border border-primary/30">
                         PRESENT
                       </span>
                     )}
@@ -309,7 +309,7 @@ export const AboutView: React.FC<AboutViewProps> = ({ onNavigate }) => {
             </p>
             <div className="grid grid-cols-1 sm:grid-cols-2 gap-space-sm">
               <div className="bg-surface-container-low p-space-md rounded-lg flex items-start gap-space-sm border border-surface-container-highest">
-                <span className="material-symbols-outlined text-primary-container text-headline-sm">apartment</span>
+                <span className="material-symbols-outlined text-primary text-headline-sm">apartment</span>
                 <div>
                   <h5 className="font-headline-sm text-headline-sm text-on-surface text-body-md">Brutalist Architecture</h5>
                   <p className="font-body-sm text-body-sm text-on-surface-variant">Raw concrete textures, monolithic scale, geometric permanence.</p>
@@ -343,8 +343,8 @@ export const AboutView: React.FC<AboutViewProps> = ({ onNavigate }) => {
           <div className="lg:col-span-6 flex flex-col justify-between mt-space-lg lg:mt-0">
             <div>
               <div className="flex items-center gap-space-xs mb-space-xs">
-                <span className="material-symbols-outlined text-primary-container text-headline-sm">memory</span>
-                <span className="font-label-caps text-label-caps text-primary-container tracking-widest uppercase">
+                <span className="material-symbols-outlined text-primary text-headline-sm">memory</span>
+                <span className="font-label-caps text-label-caps text-primary tracking-widest uppercase">
                   HARDWARE RIG / 創作環境
                 </span>
               </div>

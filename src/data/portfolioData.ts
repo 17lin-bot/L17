@@ -189,7 +189,7 @@ export const MILESTONES: Milestone[] = [
     period: '2021 — CURRENT',
     isCurrent: true,
     role: 'Founder & Principal Creative Director',
-    company: 'Kaizen Studio / 2D & 3D Visual Atelier',
+    company: '林毓庭 LIN / 2D & 3D Visual Atelier',
     description: 'Directing multidisciplinary spatial identities, real-time procedural animations, and luxury commercial visuals for global fashion brands and tech enterprises.',
     location: 'TAIPEI / REMOTE'
   },

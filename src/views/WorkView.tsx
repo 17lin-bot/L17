@@ -25,7 +25,7 @@ export const WorkView: React.FC<WorkViewProps> = ({ onNavigate }) => {
         <div className="absolute inset-0 pointer-events-none">
           <div className="absolute -top-32 left-1/4 w-[600px] h-[600px] bg-secondary-container/20 rounded-full blur-[140px]"></div>
           <div className="absolute top-1/3 right-10 w-[500px] h-[500px] bg-primary-container/15 rounded-full blur-[160px]"></div>
-          <div className="absolute inset-0 bg-[radial-gradient(rgba(219,252,255,0.06)_1px,transparent_1px)] [background-size:32px_32px] opacity-40"></div>
+          <div className="absolute inset-0 bg-[radial-gradient(rgba(15,23,42,0.08)_1px,transparent_1px)] [background-size:32px_32px] opacity-50"></div>
         </div>
 
         <div className="relative w-full px-4 md:px-margin-desktop z-10 flex flex-col items-center">
@@ -46,12 +46,12 @@ export const WorkView: React.FC<WorkViewProps> = ({ onNavigate }) => {
 
           {/* Main Dual Headline */}
           <div className="text-center w-full max-w-6xl mx-auto flex flex-col items-center select-none">
-            <h1 className="font-display-hero text-4xl sm:text-6xl md:text-display-hero uppercase tracking-tighter leading-none text-transparent bg-clip-text bg-gradient-to-b from-primary via-on-surface to-on-surface-variant drop-shadow-[0_0_35px_rgba(0,240,255,0.2)]">
+            <h1 className="font-display-hero text-4xl sm:text-6xl md:text-display-hero uppercase tracking-tighter leading-none text-transparent bg-clip-text bg-gradient-to-b from-primary via-on-surface to-on-surface-variant drop-shadow-[0_4px_24px_rgba(8,145,178,0.14)]">
               CREATIVE DESIGNER
             </h1>
             <div className="flex items-center justify-center gap-space-md -mt-1 md:-mt-4">
               <span className="h-px w-8 sm:w-16 md:w-24 bg-gradient-to-r from-transparent via-secondary to-transparent"></span>
-              <span className="font-display-hero text-4xl sm:text-6xl md:text-display-hero uppercase tracking-tighter leading-none text-transparent bg-clip-text bg-gradient-to-r from-secondary-fixed via-primary-container to-secondary drop-shadow-[0_0_30px_rgba(220,184,255,0.3)]">
+              <span className="font-display-hero text-4xl sm:text-6xl md:text-display-hero uppercase tracking-tighter leading-none text-transparent bg-clip-text bg-gradient-to-r from-secondary via-primary to-primary-fixed drop-shadow-[0_4px_24px_rgba(124,58,237,0.16)]">
                 2D &amp; 3D ARTIST
               </span>
               <span className="h-px w-8 sm:w-16 md:w-24 bg-gradient-to-r from-transparent via-primary-container to-transparent"></span>
@@ -95,7 +95,7 @@ export const WorkView: React.FC<WorkViewProps> = ({ onNavigate }) => {
           </div>
 
           {/* 3D Interactive Sculpture Centerpiece */}
-          <div className="relative w-full max-w-6xl mt-space-md rounded-xl bg-surface-container-low/60 backdrop-blur-xl p-space-xs shadow-[0_20px_60px_rgba(0,0,0,0.8)] overflow-hidden border border-surface-container-highest">
+          <div className="relative w-full max-w-6xl mt-space-md rounded-xl bg-surface-container-low/70 backdrop-blur-xl p-space-xs shadow-[0_20px_50px_rgba(15,23,42,0.08)] overflow-hidden border border-surface-container-highest">
             <div className="absolute top-space-md left-space-md z-20 flex flex-col gap-1 font-label-mono text-label-mono text-on-surface-variant/80 bg-surface-container-lowest/80 px-space-sm py-space-xs rounded-lg backdrop-blur-md pointer-events-none border border-surface-container-high">
               <div className="flex items-center gap-space-xs text-primary">
                 <span className="w-1.5 h-1.5 rounded-full bg-primary-container animate-pulse"></span>
@@ -166,7 +166,7 @@ export const WorkView: React.FC<WorkViewProps> = ({ onNavigate }) => {
                     onClick={() => setFilter(btn.key)}
                     className={`px-space-md py-space-xs rounded-lg font-label-caps text-label-caps uppercase transition-all duration-200 ${
                       isActive
-                        ? 'bg-secondary-container text-primary-container shadow-[0_0_12px_rgba(0,240,255,0.3)]'
+                        ? 'bg-secondary-container text-secondary font-bold shadow-[0_0_12px_rgba(124,58,237,0.18)]'
                         : 'text-on-surface-variant hover:text-on-surface hover:bg-surface-container-high'
                     }`}
                   >
@@ -259,7 +259,7 @@ export const WorkView: React.FC<WorkViewProps> = ({ onNavigate }) => {
           {/* Bottom Discover Archive Banner */}
           <div className="mt-space-xl p-space-lg rounded-xl bg-surface-container-high/60 backdrop-blur-xl flex flex-col md:flex-row items-center justify-between gap-space-md shadow-2xl border border-surface-container-highest">
             <div className="flex items-center gap-space-md">
-              <div className="w-12 h-12 rounded-lg bg-surface-container-highest flex items-center justify-center text-primary-container shrink-0">
+              <div className="w-12 h-12 rounded-lg bg-surface-container-highest flex items-center justify-center text-primary shrink-0">
                 <span className="material-symbols-outlined text-2xl">folder_special</span>
               </div>
               <div className="flex flex-col">

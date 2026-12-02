@@ -2,14 +2,14 @@ import React from 'react';
 
 export const Footer: React.FC = () => {
   return (
-    <footer className="w-full bg-surface-container-lowest py-space-xl border-t border-surface-container-high/40 shadow-[0_-1px_8px_rgba(0,0,0,0.3)]">
+    <footer className="w-full bg-surface-container-lowest py-space-xl border-t border-surface-container-high/60 shadow-[0_-1px_10px_rgba(15,23,42,0.05)]">
       <div className="w-full px-4 md:px-margin-desktop flex flex-col md:flex-row items-center justify-between gap-space-lg">
         <div className="flex flex-col items-center md:items-start gap-space-xs text-center md:text-left">
           <span className="font-headline-sm text-headline-sm text-on-surface uppercase tracking-tight">
-            Kaizen Studio
+            林毓庭 LIN
           </span>
           <p className="font-label-mono text-label-mono text-on-surface-variant">
-            © 2024 Kaizen Studio. All digital assets &amp; 3D entities reserved.
+            © 2024 林毓庭 LIN. All digital assets &amp; 3D entities reserved.
           </p>
         </div>
         <div className="flex flex-wrap items-center justify-center gap-space-lg">

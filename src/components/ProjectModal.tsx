@@ -26,12 +26,12 @@ export const ProjectModal: React.FC<ProjectModalProps> = ({ project, onClose, on
 
   return (
     <div
-      className="fixed inset-0 z-50 bg-surface-container-lowest/90 backdrop-blur-2xl p-4 md:p-space-xl flex items-center justify-center animate-fade-in"
+      className="fixed inset-0 z-50 bg-on-surface/40 backdrop-blur-xl p-4 md:p-space-xl flex items-center justify-center animate-fade-in"
       onClick={(e) => {
         if (e.target === e.currentTarget) onClose();
       }}
     >
-      <div className="relative w-full max-w-4xl bg-surface-container-low rounded-xl shadow-[0_24px_64px_rgba(0,0,0,0.9)] p-space-lg flex flex-col gap-space-md overflow-hidden border border-surface-container-highest">
+      <div className="relative w-full max-w-4xl bg-surface-container-lowest rounded-xl shadow-[0_24px_64px_rgba(15,23,42,0.18)] p-space-lg flex flex-col gap-space-md overflow-hidden border border-surface-container-highest">
         {/* Modal Header */}
         <div className="flex items-center justify-between pb-space-sm border-b border-surface-container-high/40">
           <div className="flex flex-col">

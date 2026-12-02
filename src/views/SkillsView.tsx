@@ -142,7 +142,7 @@ export const SkillsView: React.FC = () => {
                     backgroundImage: `url('https://lh3.googleusercontent.com/aida-public/AB6AXuDPvnQjJuLSR_hczDNRe755Mo6ymj55bs7_uWGHW3HUixqePR6g8hf0z_nXTjKf5CDZabxt-n0_pNhCUBep_WbydYk7DivzvpyqZNvMa3Q9KCCtdYnsdNkwJBX-9NgpKX6AOBsD2XSu8YWrt403fehb47oksoqiyU-zWNRVPOo3lgqsgP65H0mLxlcS3WFlSpRQ7FKfLbnZVIlkSfnO82_wXK0yvaAwZW6Qz2CckPQ')`,
                   }}
                 ></div>
-                <div className="absolute inset-0 bg-gradient-to-t from-surface-container-lowest via-surface-container-lowest/60 to-transparent"></div>
+                <div className="absolute inset-0 bg-gradient-to-t from-surface-container-lowest via-surface-container-lowest/85 to-transparent"></div>
                 <div className="relative z-10 flex flex-col gap-space-xs">
                   <span className="font-label-caps text-label-caps text-primary uppercase">TYPOGRAPHIC ARTIFACT</span>
                   <h3 className="font-headline-sm text-headline-sm text-on-surface">Structural Grid Specimen</h3>
@@ -157,7 +157,7 @@ export const SkillsView: React.FC = () => {
                     backgroundImage: `url('https://lh3.googleusercontent.com/aida-public/AB6AXuDcOj3-u3O46TooNMl7ylCVVQWc0iDUm_6eOXaVM8PFTeIEuZb8iirICZmwM-2DMyhrH5KZqWH-CtmeO11cqkX-wR1MvRgNF8TZnxhqjG0B_rC_ss36ZyZOoJyS_AgjPFo6A0yI2Crt-rAnAjNVYt3MWKmQzno5ZiwoCPgjJBAZw6ns6x3sujUoSJ6gsq0YZIG9qgMpZtZD_6CXGU0QOi2uR1SXeUlzUuke7af6aNk')`,
                   }}
                 ></div>
-                <div className="absolute inset-0 bg-gradient-to-t from-surface-container-lowest via-surface-container-lowest/60 to-transparent"></div>
+                <div className="absolute inset-0 bg-gradient-to-t from-surface-container-lowest via-surface-container-lowest/85 to-transparent"></div>
                 <div className="relative z-10 flex flex-col gap-space-xs">
                   <span className="font-label-caps text-label-caps text-secondary uppercase">IDENTITY SYSTEM</span>
                   <h3 className="font-headline-sm text-headline-sm text-on-surface">Obsidian Brand Guidelines</h3>
@@ -179,7 +179,7 @@ export const SkillsView: React.FC = () => {
                     backgroundImage: `url('https://lh3.googleusercontent.com/aida-public/AB6AXuB4HxIYPd_UCIqo9YVdhpnrXz4H3QbimfvdAbyEwAyFljR5Xm3spFaPxs5scIEsfjiET03eUndLU-_-G-PgsWIuXrxCv4Pa2hQaeAiklentFFyHWEezWogximYHrrMGpzykhc1f-D-AOkzoJNidIz5-vM6CoymzNTCcBg1C3zVjZFszV1vu6d5JKByj3GXV02ZzGPOcD8rdvZU3b7zOWMSRVmiX2iUbu4wS-AeNAB4')`,
                   }}
                 ></div>
-                <div className="absolute inset-0 bg-gradient-to-t from-surface-container-lowest via-surface-container-lowest/60 to-transparent"></div>
+                <div className="absolute inset-0 bg-gradient-to-t from-surface-container-lowest via-surface-container-lowest/85 to-transparent"></div>
                 <div className="relative z-10 flex flex-col gap-space-xs">
                   <div className="flex items-center gap-space-xs">
                     <span className="font-label-mono text-label-mono text-primary bg-surface-container-highest px-1.5 py-0.5 rounded">8K UDIM</span>
@@ -197,7 +197,7 @@ export const SkillsView: React.FC = () => {
                     backgroundImage: `url('https://lh3.googleusercontent.com/aida-public/AB6AXuDPM_kGQNx3a9a0JCGrsJDN6b8bLFPFdNZdECIlogwmIuZ9xVkJhtCPpdmscrgx5Kh-VE9QRhpITIjSSoSmtl-7CPoueMKd718gBKQcapkHdd8w3sUlpWYP_-fgP8PdeoP0nD0uNWcPSg3IsIEeFSQxgIU6YIpTQZF47E-N0jCj0tZjNf8f7lkDJwpatpEoT9ClaggAVf3nj-1mKVEp72xz3p0ejaE1BL5RH3UDYl0')`,
                   }}
                 ></div>
-                <div className="absolute inset-0 bg-gradient-to-t from-surface-container-lowest via-surface-container-lowest/60 to-transparent"></div>
+                <div className="absolute inset-0 bg-gradient-to-t from-surface-container-lowest via-surface-container-lowest/85 to-transparent"></div>
                 <div className="relative z-10 flex flex-col gap-space-xs">
                   <div className="flex items-center gap-space-xs">
                     <span className="font-label-mono text-label-mono text-secondary bg-surface-container-highest px-1.5 py-0.5 rounded">PBR COMPLEX</span>
@@ -298,7 +298,7 @@ export const SkillsView: React.FC = () => {
                     backgroundImage: `url('https://lh3.googleusercontent.com/aida-public/AB6AXuB5AA1aKmZuRi0VJxnEZmean5_yBRJ03tQVyos74JhlbYdAJXONi4sl0Lf0UMQ9KgW83jivxexYqf97B6x3BWQBriFopgXjyYKaWRH3LnibFJi5lCmPy-HupAqaUll6Pz-Qz54xlpR5h326uDUSf4A1WNwNCRKmbvhvKYw4Z3xFnckL4uN9WGLv83TZn4ewhR2zfV7eC80pl45WQX1ZnQmM5GDXw70VrukRgLhlTmI')`,
                   }}
                 ></div>
-                <div className="absolute inset-0 bg-gradient-to-t from-surface-container-lowest via-surface-container-lowest/60 to-transparent"></div>
+                <div className="absolute inset-0 bg-gradient-to-t from-surface-container-lowest via-surface-container-lowest/85 to-transparent"></div>
                 <div className="relative z-10 flex flex-col gap-space-xs">
                   <span className="font-label-caps text-label-caps text-primary uppercase">CONCEPT KEYFRAME</span>
                   <h3 className="font-headline-sm text-headline-sm text-on-surface">Titan Vessel Horizon</h3>
@@ -313,7 +313,7 @@ export const SkillsView: React.FC = () => {
                     backgroundImage: `url('https://lh3.googleusercontent.com/aida-public/AB6AXuBlnjP8FJvoZzSF80Lgce7oNtFy4Pk9DjT1pPDiut10eCCr0YqqyVtj6szbgW2iyKayMtL2rCuiIaqZiyrBgMCa8vaiTJ6h_yatcMPlZ52X0On1myl4gZ2lNOpgTUVAE2yJNA9X2B0KgxaSPWPyxcupKa3_8MNax2-JOmw7S7hdSl3Ubls24JFYJIiDswCQz3XcAtwqOhI0Hib_M7zk4ss-E1Rr-UjKdNMq6hqQHLc')`,
                   }}
                 ></div>
-                <div className="absolute inset-0 bg-gradient-to-t from-surface-container-lowest via-surface-container-lowest/60 to-transparent"></div>
+                <div className="absolute inset-0 bg-gradient-to-t from-surface-container-lowest via-surface-container-lowest/85 to-transparent"></div>
                 <div className="relative z-10 flex flex-col gap-space-xs">
                   <span className="font-label-caps text-label-caps text-secondary uppercase">GENERATIVE SYMBIOSIS</span>
                   <h3 className="font-headline-sm text-headline-sm text-on-surface">Bio-Synthetic Synthesis</h3>
@@ -335,7 +335,7 @@ export const SkillsView: React.FC = () => {
                     backgroundImage: `url('https://lh3.googleusercontent.com/aida-public/AB6AXuD8BO0eyias0pijUuiXjkeVPYj2sxlmlMvf2vFdEBjZ6zjBHURC5U0h64TYjVIWGcA8N3_nus0jCV5B-X2JthH35xdXhouZuM9-eu65N1CwMVqNBySj6Jwf7kvs6s99ErSo8Rwt9l7grjI_njSR2xmh4NvjlCy3YMTSj3Y2Idt_ESvFWNRhdbydGiUnxv_tqTVQEBC_PyfXnPek6OugV6ojN8sqoUF8W7ldp5U5Bs0')`,
                   }}
                 ></div>
-                <div className="absolute inset-0 bg-gradient-to-t from-surface-container-lowest via-surface-container-lowest/60 to-transparent"></div>
+                <div className="absolute inset-0 bg-gradient-to-t from-surface-container-lowest via-surface-container-lowest/85 to-transparent"></div>
                 <div className="relative z-10 flex flex-col gap-space-xs">
                   <div className="flex items-center gap-space-xs">
                     <span className="w-2 h-2 rounded-full bg-primary-container animate-ping"></span>
@@ -353,7 +353,7 @@ export const SkillsView: React.FC = () => {
                     backgroundImage: `url('https://lh3.googleusercontent.com/aida-public/AB6AXuDfCjC9qLkYfnI1489mNyV9l15_xC2z48WdmQE5Kh9-RvHgCYvHi5mdxaDm_s4ZzE4GQXVANuEKDzWXfOQkBhsnj1mc5bfLmIeEw8ISrxnQZX7OBFl8spUdMxEyk_ZbRZzCiB4n6FoHTtU_--0bMGaPtzc-4av9hYYLnYddcX6aiyOcZTqYIjBZ2LycQfhu10K2IR7xvM0EhSelcbs3WQfh7zh54bxLg_k_RjTGx80')`,
                   }}
                 ></div>
-                <div className="absolute inset-0 bg-gradient-to-t from-surface-container-lowest via-surface-container-lowest/60 to-transparent"></div>
+                <div className="absolute inset-0 bg-gradient-to-t from-surface-container-lowest via-surface-container-lowest/85 to-transparent"></div>
                 <div className="relative z-10 flex flex-col gap-space-xs">
                   <div className="flex items-center gap-space-xs">
                     <span className="font-label-mono text-label-mono text-secondary bg-surface-container-highest px-1.5 py-0.5 rounded">GPU SIM</span>

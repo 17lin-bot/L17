@@ -51,7 +51,7 @@ export const CaseStudiesView: React.FC<CaseStudiesViewProps> = ({ onNavigate }) 
               backgroundImage: `url('https://lh3.googleusercontent.com/aida-public/AB6AXuAlsc98Tfhpl6XDAsc_VwIqewlPLzfhZ9aMistHRd_wkxrQXmTqaqBLTYW-e38VHrntTnHIixU1ClanZzHonv6RroVkr3GU0Jw3UuFb6SQIuKamSloCVWRuWzjta3COlqPjYcBKuA9GJB1YuWonEK9Jk22zSIcDLwvSV13xMB9qKnjHDnZZOicjRq8TrIsYDb29o7KqXsBW9zenpmw7usmImtIf89tR_SWxUei4XCI')`,
             }}
           ></div>
-          <div className="absolute inset-0 bg-gradient-to-t from-surface-container-lowest via-surface-container-lowest/40 to-transparent flex flex-col justify-end p-space-md md:p-space-xl">
+          <div className="absolute inset-0 bg-gradient-to-t from-surface-container-lowest via-surface-container-lowest/80 to-transparent flex flex-col justify-end p-space-md md:p-space-xl">
             <div className="flex flex-col gap-space-md max-w-4xl">
               <div className="flex flex-wrap items-center gap-space-xs">
                 <span className="px-space-sm py-space-xs rounded-full bg-secondary-container/50 text-secondary font-label-caps text-label-caps uppercase border border-secondary/30">
@@ -168,7 +168,7 @@ export const CaseStudiesView: React.FC<CaseStudiesViewProps> = ({ onNavigate }) 
                   backgroundImage: `url('https://lh3.googleusercontent.com/aida-public/AB6AXuD-zBQdDSX4FjX9IN4IAbpwD24nI_cUPv8OUL2iVd1l-1_ntWQ074u6YxCal46ROb4UXFbCZimKmslpXYF4bci9aRZi4jCN2MkGn4ut9VSTGoihO_AMEM2Z_kRoutTWJapqXoYKdd6gU5gkRAlIwMrkKkL_DwefQhA9fyb8qSf3DyjOp2gPj3LQenY3zvXdbYsK4Ma1lFhR2paOfQKi6ckNh6R3zKDRhAHvnCs87p4')`,
                 }}
               ></div>
-              <div className="absolute bottom-0 inset-x-0 p-space-md bg-gradient-to-t from-surface-container-lowest via-surface-container-lowest/60 to-transparent">
+              <div className="absolute bottom-0 inset-x-0 p-space-md bg-gradient-to-t from-surface-container-lowest via-surface-container-lowest/85 to-transparent">
                 <span className="font-label-caps text-label-caps text-primary uppercase">REF. 01 // CELESTIAL HOROLOGY</span>
                 <h4 className="font-headline-sm text-headline-sm text-on-surface">Astronomical Armillary Core</h4>
               </div>
@@ -183,7 +183,7 @@ export const CaseStudiesView: React.FC<CaseStudiesViewProps> = ({ onNavigate }) 
                     backgroundImage: `url('https://lh3.googleusercontent.com/aida-public/AB6AXuDMbCxNrhNXZMVvVpRqvpoWYXvtQRJIKKV_Y1Sr95HD6YZLZb-At4jMkwyVY0c0z0YJPmkyPDNX12omvosXeaNrdUcgnEJxrOqWw1x-e5Z1Z6ljAuqwRoeH6I6g91wkY1uvtNgXpNydmTq450_yPhOhSFzYLNkIAdiOPdzpujWX4KDs9MykY75-YfKlz-RnUq6s5Hlkk5jzv5nENFese8B5A1iZT7cqfeMAUNobtL0')`,
                   }}
                 ></div>
-                <div className="absolute bottom-0 inset-x-0 p-space-md bg-gradient-to-t from-surface-container-lowest to-transparent">
+                <div className="absolute bottom-0 inset-x-0 p-space-md bg-gradient-to-t from-surface-container-lowest via-surface-container-lowest/85 to-transparent">
                   <span className="font-label-caps text-label-caps text-secondary uppercase">REF. 02 // AEROSPACE TITANIUM</span>
                   <p className="font-label-mono text-label-mono text-on-surface">Grade-5 Specular Roughness</p>
                 </div>
@@ -196,7 +196,7 @@ export const CaseStudiesView: React.FC<CaseStudiesViewProps> = ({ onNavigate }) 
                     backgroundImage: `url('https://lh3.googleusercontent.com/aida-public/AB6AXuAeEyYkxDGvNPO-t6l5ZnXawyBWb6aweJ7e83vT8lInu-KlyRPma1KPxWrtcGLYXym638MEOYvZRCOvyGStjvWmHaMwBCeQuvnbbGNlEfCEsvQ9mb4RcEQjKQglKs4QqSacUy7vHhK5Dh7ZPkzhrQ54v0d5mmfV4dImfjYQXCmaLsGKNsmmFWvniU8MK0-wnSyJNQIxI7KfSCcJByvoyQJ1V7l19xU7KS1HyXNZZls')`,
                   }}
                 ></div>
-                <div className="absolute bottom-0 inset-x-0 p-space-md bg-gradient-to-t from-surface-container-lowest to-transparent">
+                <div className="absolute bottom-0 inset-x-0 p-space-md bg-gradient-to-t from-surface-container-lowest via-surface-container-lowest/85 to-transparent">
                   <span className="font-label-caps text-label-caps text-primary uppercase">REF. 03 // SAPPHIRE CAUSTICS</span>
                   <p className="font-label-mono text-label-mono text-on-surface">Thin-Film Optical Dispersion</p>
                 </div>
