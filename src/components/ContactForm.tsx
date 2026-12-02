@@ -125,14 +125,14 @@ export const ContactForm: React.FC = () => {
       <div className="flex flex-col gap-space-xs">
         <div className="flex items-center justify-between">
           <span className="font-label-caps text-label-caps text-primary tracking-widest uppercase">
-            Project Commission Dispatch
+            專案委託表單傳送
           </span>
           <span className="font-label-mono text-label-mono text-on-surface-variant">
-            STEP 01 OF 01
+            步驟 01 / 01
           </span>
         </div>
         <h2 className="font-headline-md text-headline-md text-on-surface font-bold">
-          Initiate Project Dialogue / 委託諮詢表單
+          委託諮詢表單
         </h2>
         <p className="font-body-sm text-body-sm text-on-surface-variant">
           請填寫您的專案範疇與預期規格，我們將在一個工作日內提供時程規劃與估算報告。
@@ -192,9 +192,9 @@ export const ContactForm: React.FC = () => {
         <div className="flex flex-col gap-1 relative">
           <label className="font-label-mono text-label-mono text-on-surface uppercase flex justify-between" htmlFor="client_name">
             <span>
-              01. Your Name / 委託人姓名 <span className="text-primary">*</span>
+              01. 委託人姓名 <span className="text-primary">*</span>
             </span>
-            <span className="text-on-surface-variant">REQUIRED</span>
+            <span className="text-on-surface-variant">必填</span>
           </label>
           <div className="relative">
             <input
@@ -204,7 +204,7 @@ export const ContactForm: React.FC = () => {
               value={formData.name}
               onChange={handleChange}
               onBlur={() => handleBlur('name')}
-              placeholder="e.g. Elena Rostova or Studio Nova Inc."
+              placeholder="例如：林先生 / 某某設計有限公司"
               className={`w-full px-space-md py-space-sm bg-surface-container rounded-lg text-on-surface font-body-md placeholder:text-on-surface-variant/40 focus:outline-none focus:bg-surface-container-high transition-colors shadow-inner border ${
                 errors.name ? 'border-error bg-error-container/20' : 'border-transparent'
               }`}
@@ -226,9 +226,9 @@ export const ContactForm: React.FC = () => {
         <div className="flex flex-col gap-1 relative">
           <label className="font-label-mono text-label-mono text-on-surface uppercase flex justify-between" htmlFor="client_email">
             <span>
-              02. Email Address / 電子郵件信箱 <span className="text-primary">*</span>
+              02. 電子郵件信箱 <span className="text-primary">*</span>
             </span>
-            <span className="text-on-surface-variant">RFC-5322 SPEC</span>
+            <span className="text-on-surface-variant">電郵格式驗證</span>
           </label>
           <div className="relative">
             <input
@@ -260,9 +260,9 @@ export const ContactForm: React.FC = () => {
         <div className="flex flex-col gap-1 relative">
           <label className="font-label-mono text-label-mono text-on-surface uppercase flex justify-between" htmlFor="client_subject">
             <span>
-              03. Subject &amp; Project Domain / 專案類型 <span className="text-primary">*</span>
+              03. 專案類型與需求領域 <span className="text-primary">*</span>
             </span>
-            <span className="text-on-surface-variant">CLASSIFICATION</span>
+            <span className="text-on-surface-variant">類別選擇</span>
           </label>
           <div className="relative">
             <select
@@ -275,13 +275,13 @@ export const ContactForm: React.FC = () => {
                 errors.subject ? 'border-error bg-error-container/20' : 'border-transparent'
               }`}
             >
-              <option value="" disabled>Select Commission Type / 請選擇專案項目</option>
-              <option value="3D Art & CGI Visualization">3D Art & Key Visual Direction (主視覺美術)</option>
-              <option value="Commercial 3D Product Renders">Commercial Product Renders & Motion (產品渲染動態)</option>
-              <option value="Interactive WebGL & Realtime">Interactive WebGL / Unreal Engine 5 Realtime 互動開發</option>
-              <option value="2D Concept Design & Matte Painting">2D Concept Art & Worldbuilding (概念美術設計)</option>
-              <option value="Commercial IP Licensing">Commercial IP Licensing & Exhibition (商業展演授權)</option>
-              <option value="Other Bespoke Collaboration">Other Bespoke Creative Inquiries (其他合作)</option>
+              <option value="" disabled>請選擇專案項目</option>
+              <option value="3D 藝術與主視覺設計">3D 藝術與主視覺設計</option>
+              <option value="商業 3D 產品渲染與動態">商業產品 3D 渲染與動態視覺</option>
+              <option value="互動式 WebGL 與即時運算開發">互動式 WebGL / Unreal Engine 5 即時視覺開發</option>
+              <option value="2D 概念美術與世界觀設定">2D 概念美術與數位場景繪製</option>
+              <option value="商業 IP 授權與展演">商業 IP 授權與展演視覺合作</option>
+              <option value="其他客製化合作">其他客製化視覺合作</option>
             </select>
             <span className="material-symbols-outlined absolute right-3 top-3 text-on-surface-variant pointer-events-none">
               expand_more
@@ -298,12 +298,12 @@ export const ContactForm: React.FC = () => {
         <div className="flex flex-col gap-1 relative">
           <div className="flex justify-between items-center">
             <label className="font-label-mono text-label-mono text-on-surface uppercase" htmlFor="client_message">
-              04. Project Scope &amp; Brief / 專案簡介與規格需求 <span className="text-primary">*</span>
+              04. 專案簡介與規格需求 <span className="text-primary">*</span>
             </label>
             <div className="font-label-mono text-label-mono text-on-surface-variant">
               <span className={formData.message.length > 1000 ? 'text-secondary font-bold' : 'text-primary'}>
                 {formData.message.length}
-              </span> / 1200 CHARS
+              </span> / 1200 字元
             </div>
           </div>
           <textarea
@@ -314,7 +314,7 @@ export const ContactForm: React.FC = () => {
             value={formData.message}
             onChange={handleChange}
             onBlur={() => handleBlur('message')}
-            placeholder="Describe your vision, timeline, target deliverables (e.g. 4K renders, WebGL runtime, rigged assets), and reference links..."
+            placeholder="請簡述您的創作構想、預計時程、交付格式需求（例如 4K 渲染圖、WebGL 互動網頁、3D 綁定模型）或參考連結..."
             className={`w-full px-space-md py-space-sm bg-surface-container rounded-lg text-on-surface font-body-md placeholder:text-on-surface-variant/40 focus:outline-none focus:bg-surface-container-high transition-colors shadow-inner resize-y border ${
               errors.message ? 'border-error bg-error-container/20' : 'border-transparent'
             }`}
@@ -337,12 +337,12 @@ export const ContactForm: React.FC = () => {
               className="w-5 h-5 accent-primary-container rounded bg-surface-container-high cursor-pointer"
             />
             <span className="font-label-mono text-label-mono text-on-surface">
-              I am human &amp; agree to Studio NDA terms / 人機驗證
+              我已確認非機器人並同意工作室保密條款
             </span>
           </label>
           <div className="flex items-center gap-space-xs text-on-surface-variant">
             <span className="material-symbols-outlined text-base text-primary">security</span>
-            <span className="font-label-caps text-label-caps uppercase">SHA-256 ZERO BOT SHIELD</span>
+            <span className="font-label-caps text-label-caps uppercase">防機器人安全防護</span>
           </div>
         </div>
         {errors.captcha && (
@@ -364,19 +364,19 @@ export const ContactForm: React.FC = () => {
                   <circle className="opacity-25" cx="12" cy="12" r="10" stroke="currentColor" strokeWidth="4"></circle>
                   <path className="opacity-75" fill="currentColor" d="M4 12a8 8 0 018-8V0C5.373 0 0 5.373 0 12h4zm2 5.291A7.962 7.962 0 014 12H0c0 3.042 1.135 5.824 3 7.938l3-2.647z"></path>
                 </svg>
-                <span>Transmitting Data...</span>
+                <span>資料傳送中...</span>
               </>
             ) : (
               <>
                 <span className="material-symbols-outlined text-xl group-hover:translate-x-1 transition-transform">
                   send
                 </span>
-                <span>Transmit Inquiry / 發送專案委託</span>
+                <span>發送專案委託</span>
               </>
             )}
           </button>
           <span className="font-label-mono text-label-mono text-on-surface-variant text-center sm:text-left">
-            Typical reply window: <strong className="text-on-surface">≤ 24h</strong>. Direct NDA available upon kickoff.
+            標準回覆時間：<strong className="text-on-surface">24 小時內</strong>。專案啟動即可簽署雙向保密協議（NDA）。
           </span>
         </div>
       </form>

@@ -36,24 +36,24 @@ export const ContactView: React.FC = () => {
             <div className="flex items-center gap-space-xs px-space-md py-1 rounded-full bg-secondary-container/30 backdrop-blur-md border border-secondary/30">
               <span className="w-2 h-2 rounded-full bg-primary-container animate-pulse"></span>
               <span className="font-label-caps text-label-caps text-secondary tracking-widest uppercase">
-                Currently Accepting Q3/Q4 Commissions
+                目前開放 Q3/Q4 專案委託
               </span>
             </div>
             <div className="flex items-center gap-space-xs px-space-md py-1 rounded-full bg-surface-container-high/60 backdrop-blur-md border border-surface-container-highest">
               <span className="material-symbols-outlined text-primary text-base">public</span>
               <span className="font-label-mono text-label-mono text-on-surface-variant">
-                Taipei / Remote Worldwide • 25.0330° N, 121.5654° E
+                台北 / 全球遠端合作 • 25.0330° N, 121.5654° E
               </span>
             </div>
           </div>
 
           <h1 className="font-display-hero text-3xl sm:text-5xl md:text-display-hero text-transparent bg-clip-text bg-gradient-to-r from-primary via-primary-container to-secondary uppercase tracking-tight selection:text-surface drop-shadow-[0_0_35px_rgba(0,240,255,0.2)]">
-            LET'S CREATE SOMETHING AMAZING.
+            一起創造令人驚豔的視覺作品
           </h1>
 
           <div className="flex flex-col gap-space-xs max-w-3xl">
             <p className="font-body-xl text-lg md:text-body-xl text-on-surface font-light">
-              Have a project in mind? Let's work together and bring your ideas to life.
+              有專案想法嗎？歡迎與我們聯繫，將您的創意構想轉化為真實視覺體驗。
             </p>
             <p className="font-body-md text-body-md text-on-surface-variant">
               歡迎各類品牌視覺合作、3D 專案委託、商業授權或概念藝術諮詢。從前置分鏡、次世代幾何建模至動態光影合成，打造極致感官沈浸。
@@ -73,15 +73,15 @@ export const ContactView: React.FC = () => {
               <div className="flex flex-col gap-space-md relative z-10">
                 <div className="flex items-center justify-between">
                   <span className="font-label-caps text-label-caps text-on-surface-variant tracking-wider uppercase">
-                    Direct Inquiries / 直接來信
+                    直接來信諮詢
                   </span>
                   <span className="flex items-center gap-1 font-label-mono text-label-mono text-primary">
-                    <span className="material-symbols-outlined text-sm">bolt</span> PGP ENCRYPTED
+                    <span className="material-symbols-outlined text-sm">bolt</span> PGP 加密通道
                   </span>
                 </div>
                 <div>
                   <span className="font-label-mono text-label-mono text-on-surface-variant uppercase block">
-                    Transmission Gateway
+                    官方聯繫信箱
                   </span>
                   <a
                     className="font-headline-sm text-headline-sm text-on-surface hover:text-primary-container transition-colors tracking-tight"
@@ -100,7 +100,7 @@ export const ContactView: React.FC = () => {
                       {copied ? 'done' : 'content_copy'}
                     </span>
                     <span className="font-label-mono text-label-mono uppercase">
-                      {copied ? 'Copied to Clipboard!' : 'Copy Email Address'}
+                      {copied ? '已複製到剪貼簿！' : '複製電子信箱'}
                     </span>
                   </button>
                   <a
@@ -108,7 +108,7 @@ export const ContactView: React.FC = () => {
                     href="mailto:contact@kaizenstudio.design?subject=%E6%9E%97%E6%AF%93%E5%BA%AD%20LIN%20Commission%20Inquiry"
                   >
                     <span className="material-symbols-outlined text-base">open_in_new</span>
-                    <span className="font-label-mono text-label-mono uppercase">Mailto Client</span>
+                    <span className="font-label-mono text-label-mono uppercase">開啟郵件軟體</span>
                   </a>
                 </div>
                 {copied && (
@@ -123,9 +123,9 @@ export const ContactView: React.FC = () => {
             <div className="p-space-lg rounded-xl bg-surface-container-low shadow-xl flex flex-col gap-space-md backdrop-blur-xl border border-surface-container-highest">
               <div className="flex items-center justify-between pb-space-xs border-b border-surface-container-high/40">
                 <span className="font-label-caps text-label-caps text-on-surface-variant uppercase tracking-wider">
-                  Social Channels &amp; Repositories
+                  社群頻道與作品平台
                 </span>
-                <span className="font-label-mono text-label-mono text-on-surface-variant">ACTIVE CHANNELS</span>
+                <span className="font-label-mono text-label-mono text-on-surface-variant">活躍管道</span>
               </div>
               <div className="flex flex-col gap-space-sm">
                 <a
@@ -221,12 +221,12 @@ export const ContactView: React.FC = () => {
             {/* Studio Telemetry Deck */}
             <div className="p-space-lg rounded-xl bg-surface-container-low shadow-xl flex flex-col gap-space-sm backdrop-blur-xl border border-surface-container-highest">
               <div className="flex items-center justify-between text-on-surface-variant">
-                <span className="font-label-caps text-label-caps uppercase tracking-wider">Studio Telemetry</span>
-                <span className="font-label-mono text-label-mono">ENGINE V4.2</span>
+                <span className="font-label-caps text-label-caps uppercase tracking-wider">工作室即時狀態</span>
+                <span className="font-label-mono text-label-mono">系統 V4.2</span>
               </div>
               <div className="flex items-center justify-between py-space-xs text-on-surface">
-                <span className="font-label-mono text-label-mono">Render Farms Capacity</span>
-                <span className="font-label-mono text-label-mono text-primary font-bold">88.4% Available</span>
+                <span className="font-label-mono text-label-mono">算圖農場負載可用度</span>
+                <span className="font-label-mono text-label-mono text-primary font-bold">88.4% 可用</span>
               </div>
               <div className="w-full bg-surface-container-highest rounded-full h-2 overflow-hidden">
                 <div className="bg-gradient-to-r from-primary-container to-secondary-container h-full w-[88%]"></div>
@@ -234,11 +234,11 @@ export const ContactView: React.FC = () => {
               <div className="grid grid-cols-2 gap-space-sm pt-space-xs font-label-mono text-label-mono text-on-surface-variant">
                 <div className="flex flex-col p-space-sm rounded bg-surface-container border border-surface-container-highest">
                   <span className="text-on-surface">Octane / Unreal 5.4</span>
-                  <span className="text-primary font-semibold">Raytracing Ready</span>
+                  <span className="text-primary font-semibold">光線追蹤就緒</span>
                 </div>
                 <div className="flex flex-col p-space-sm rounded bg-surface-container border border-surface-container-highest">
-                  <span className="text-on-surface">Response SLA</span>
-                  <span className="text-secondary font-bold">≤ 24h GMT+8</span>
+                  <span className="text-on-surface">標準回覆時效</span>
+                  <span className="text-secondary font-bold">24 小時內 (GMT+8)</span>
                 </div>
               </div>
             </div>
@@ -251,8 +251,8 @@ export const ContactView: React.FC = () => {
                 src="https://lh3.googleusercontent.com/aida-public/AB6AXuASLJiJPGTleVgiV3WjliJ-XxTb_2CHz-LiGAQoktX9Rw4ffPjWugb6xct3fB0ia6Y94ylN8m7EIPgRGakkQ1u8RjkXp03axT6d3-sMk83S3JdNyWGG9qRZGu4Y8o2ngQDceyrbo_0Kq06zhmgbSdjsl9fyWtIiKvkELxJwqthag8fFZpLyYjJS7cTHNYcZhwLw6LPa8JTuP1Zr7JEzqudV5UVe-dvLX2oAdXSBywY"
               />
               <div className="absolute inset-0 bg-gradient-to-t from-surface-container-lowest via-surface-container-lowest/85 to-transparent flex flex-col justify-end p-space-md">
-                <span className="font-label-caps text-label-caps text-primary uppercase">Atelier HQ • Taipei Physical Lab</span>
-                <span className="font-body-sm text-body-sm text-on-surface">Cross-disciplinary generative pipelines &amp; bespoke CGI engineering.</span>
+                <span className="font-label-caps text-label-caps text-primary uppercase">工作室據點 • 台北實體實驗室</span>
+                <span className="font-body-sm text-body-sm text-on-surface">跨領域生成式視覺管線與客製化 CGI 影像工程。</span>
               </div>
             </div>
           </div>
@@ -271,11 +271,11 @@ export const ContactView: React.FC = () => {
             <div className="flex items-center gap-space-xs px-space-md py-1 rounded-full bg-surface-container-high border border-surface-container-highest">
               <span className="material-symbols-outlined text-sm text-primary">help</span>
               <span className="font-label-caps text-label-caps text-primary tracking-widest uppercase">
-                Client Intel &amp; Guidelines
+                客戶合作指南
               </span>
             </div>
             <h2 className="font-headline-lg text-2xl md:text-headline-lg text-on-surface font-bold uppercase tracking-tight">
-              Frequently Asked Questions / 常見合作諮詢
+              常見合作諮詢 FAQ
             </h2>
             <p className="font-body-md text-body-md text-on-surface-variant max-w-xl">
               清楚透明的交件格式、預算架構與製作期程，確保跨國與各型專案流暢運作。

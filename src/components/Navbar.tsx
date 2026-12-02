@@ -10,12 +10,12 @@ interface NavbarProps {
 export const Navbar: React.FC<NavbarProps> = ({ currentPage, onNavigate }) => {
   const [mobileMenuOpen, setMobileMenuOpen] = useState(false);
 
-  const navLinks: { path: PageType; labelEn: string; labelZh: string }[] = [
-    { path: 'work', labelEn: 'Work', labelZh: '精選作品' },
-    { path: 'case-studies', labelEn: 'Case Studies', labelZh: '案例' },
-    { path: 'about', labelEn: 'About', labelZh: '關於' },
-    { path: 'skills', labelEn: 'Skills', labelZh: '技能' },
-    { path: 'contact', labelEn: 'Contact', labelZh: '聯絡' },
+  const navLinks: { path: PageType; label: string }[] = [
+    { path: 'work', label: '精選作品' },
+    { path: 'case-studies', label: '深入案例' },
+    { path: 'about', label: '關於我' },
+    { path: 'skills', label: '專業技能' },
+    { path: 'contact', label: '聯絡委託' },
   ];
 
   const handleNavClick = (path: PageType) => {
@@ -41,8 +41,8 @@ export const Navbar: React.FC<NavbarProps> = ({ currentPage, onNavigate }) => {
             <span className="font-headline-sm text-headline-sm tracking-tight text-on-surface uppercase group-hover:text-primary transition-colors">
               林毓庭 LIN
             </span>
-            <span className="font-label-mono text-label-mono text-on-surface-variant uppercase">
-              2D / 3D Visual Atelier
+            <span className="font-label-mono text-label-mono text-on-surface-variant">
+              2D / 3D 視覺藝術工作室
             </span>
           </div>
         </button>
@@ -61,7 +61,7 @@ export const Navbar: React.FC<NavbarProps> = ({ currentPage, onNavigate }) => {
                     : 'text-on-surface-variant hover:text-on-surface hover:bg-surface-container-high'
                 }`}
               >
-                {link.labelEn} / {link.labelZh}
+                {link.label}
               </button>
             );
           })}
@@ -72,7 +72,7 @@ export const Navbar: React.FC<NavbarProps> = ({ currentPage, onNavigate }) => {
           <div className="hidden sm:flex items-center gap-space-xs px-space-md py-space-xs rounded-full bg-secondary-container/40 border border-secondary-container/60">
             <span className="w-2 h-2 rounded-full bg-primary-container animate-pulse"></span>
             <span className="font-label-caps text-label-caps text-secondary uppercase tracking-wider">
-              AVAILABLE FOR COMMISSIONS
+              開放專案委託中
             </span>
           </div>
           <div className="h-8 w-px bg-surface-container-highest mx-space-xs hidden sm:block"></div>
@@ -86,7 +86,7 @@ export const Navbar: React.FC<NavbarProps> = ({ currentPage, onNavigate }) => {
           <button
             onClick={() => setMobileMenuOpen(!mobileMenuOpen)}
             className="lg:hidden p-2 rounded-lg bg-surface-container-high text-on-surface hover:text-primary transition-colors focus:outline-none"
-            aria-label="Toggle Navigation Menu"
+            aria-label="切換導覽選單"
           >
             <span className="material-symbols-outlined text-2xl">
               {mobileMenuOpen ? 'close' : 'menu'}
@@ -110,14 +110,14 @@ export const Navbar: React.FC<NavbarProps> = ({ currentPage, onNavigate }) => {
                     : 'text-on-surface-variant hover:text-on-surface hover:bg-surface-container-high'
                 }`}
               >
-                <span>{link.labelEn} / {link.labelZh}</span>
+                <span>{link.label}</span>
                 <span className="material-symbols-outlined text-sm">arrow_forward</span>
               </button>
             );
           })}
           <div className="pt-2 border-t border-surface-container-high flex items-center gap-2 text-label-caps text-secondary font-label-caps">
             <span className="w-2 h-2 rounded-full bg-primary-container animate-pulse"></span>
-            AVAILABLE FOR COMMISSIONS
+            開放專案委託中
           </div>
         </div>
       )}

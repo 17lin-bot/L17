@@ -45,7 +45,7 @@ export const ProjectModal: React.FC<ProjectModalProps> = ({ project, onClose, on
           <button
             onClick={onClose}
             className="w-10 h-10 rounded-lg bg-surface-container-high hover:bg-surface-container-highest flex items-center justify-center text-on-surface transition-colors focus:outline-none"
-            aria-label="Close modal"
+            aria-label="關閉視窗"
           >
             <span className="material-symbols-outlined">close</span>
           </button>
@@ -59,7 +59,7 @@ export const ProjectModal: React.FC<ProjectModalProps> = ({ project, onClose, on
             className="w-full h-full object-cover"
           />
           <div className="absolute bottom-space-sm left-space-sm bg-surface-container-lowest/80 px-space-sm py-space-xs rounded font-label-mono text-label-mono text-primary-fixed backdrop-blur-md">
-            ORIGINAL FIDELITY // 4096 x 2160 PRORES
+            原始高畫質規格 // 4096 x 2160 PRORES
           </div>
         </div>
 
@@ -70,7 +70,7 @@ export const ProjectModal: React.FC<ProjectModalProps> = ({ project, onClose, on
               {project.description}
             </p>
             <div className="flex items-center gap-space-sm font-label-mono text-label-mono text-on-surface-variant mt-1">
-              <span>TECH STACK:</span>
+              <span>使用工具：</span>
               <span className="text-secondary font-medium">
                 {project.tools.join(', ')}
               </span>
@@ -85,7 +85,7 @@ export const ProjectModal: React.FC<ProjectModalProps> = ({ project, onClose, on
               }}
               className="px-space-md py-space-sm rounded-lg bg-primary-container text-on-primary-container font-headline-sm text-headline-sm uppercase tracking-wide transition-all hover:shadow-[0_0_20px_rgba(0,240,255,0.4)]"
             >
-              Open Case Study
+              查看完整案例解析
             </button>
           </div>
         </div>

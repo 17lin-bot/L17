@@ -34,11 +34,11 @@ export const WorkView: React.FC<WorkViewProps> = ({ onNavigate }) => {
             <div className="flex items-center gap-space-sm">
               <span className="w-2 h-2 rounded-full bg-primary-container animate-ping"></span>
               <span className="font-label-caps text-label-caps text-primary tracking-widest uppercase">
-                KAIZEN / KAI SHEN // ARCHIVE v4.2
+                林毓庭 LIN // 作品檔案庫 v4.2
               </span>
             </div>
             <div className="flex items-center gap-space-md font-label-mono text-label-mono text-on-surface-variant">
-              <span>LAT 25.0330° N / LON 121.5654° E</span>
+              <span>台北座標 25.0330° N / 121.5654° E</span>
               <span className="hidden sm:inline text-surface-container-highest">|</span>
               <span className="text-primary-fixed">OCTANE • UNREAL 5 • HOUDINI</span>
             </div>
@@ -47,27 +47,27 @@ export const WorkView: React.FC<WorkViewProps> = ({ onNavigate }) => {
           {/* Main Dual Headline */}
           <div className="text-center w-full max-w-6xl mx-auto flex flex-col items-center select-none">
             <h1 className="font-display-hero text-4xl sm:text-6xl md:text-display-hero uppercase tracking-tighter leading-none text-transparent bg-clip-text bg-gradient-to-b from-primary via-on-surface to-on-surface-variant drop-shadow-[0_4px_24px_rgba(8,145,178,0.14)]">
-              CREATIVE DESIGNER
+              創意視覺設計師
             </h1>
             <div className="flex items-center justify-center gap-space-md -mt-1 md:-mt-4">
               <span className="h-px w-8 sm:w-16 md:w-24 bg-gradient-to-r from-transparent via-secondary to-transparent"></span>
               <span className="font-display-hero text-4xl sm:text-6xl md:text-display-hero uppercase tracking-tighter leading-none text-transparent bg-clip-text bg-gradient-to-r from-secondary via-primary to-primary-fixed drop-shadow-[0_4px_24px_rgba(124,58,237,0.16)]">
-                2D &amp; 3D ARTIST
+                2D &amp; 3D 數位藝術家
               </span>
               <span className="h-px w-8 sm:w-16 md:w-24 bg-gradient-to-r from-transparent via-primary-container to-transparent"></span>
             </div>
           </div>
 
-          {/* Core Concept & Bilingual Manifesto */}
+          {/* Core Concept & Manifesto */}
           <div className="mt-space-md max-w-3xl text-center flex flex-col items-center gap-space-xs">
             <p className="font-headline-md text-xl md:text-headline-md text-primary tracking-tight font-medium">
-              Transforming Ideas Into Visual Experiences.
+              將創意轉化為具有獨特風格的視覺體驗
             </p>
             <p className="font-body-xl text-lg md:text-body-xl text-on-surface-variant font-light">
-              將創意轉化為具有獨特風格的視覺體驗。
+              融合前衛平面排版與電影級程序化 3D 美學，探索跨維度的感官極限。
             </p>
             <p className="font-body-md text-body-md text-on-surface-variant max-w-2xl mt-space-xs">
-              Synthesizing avant-garde graphic brutalism with cinematic procedural 3D aesthetics. Crafting visceral digital artifacts, spatial brand architecture, and hyper-real interactive environments.
+              專注打造極具視覺張力的數位作品、空間品牌識別與超寫實互動環境，從概念發想至光影渲染，為每個專案賦予鮮明靈魂。
             </p>
           </div>
 
@@ -77,7 +77,7 @@ export const WorkView: React.FC<WorkViewProps> = ({ onNavigate }) => {
               href="#featured-works"
               className="group relative px-space-lg py-space-sm rounded-lg bg-primary-container text-on-primary-container font-headline-sm text-headline-sm tracking-wide uppercase transition-all duration-300 hover:shadow-[0_0_28px_rgba(0,240,255,0.6)] hover:-translate-y-0.5 flex items-center gap-space-xs"
             >
-              <span>View My Work</span>
+              <span>瀏覽精選作品</span>
               <span className="material-symbols-outlined transition-transform duration-300 group-hover:translate-y-0.5">
                 arrow_downward
               </span>
@@ -89,7 +89,7 @@ export const WorkView: React.FC<WorkViewProps> = ({ onNavigate }) => {
               }}
               className="px-space-lg py-space-sm rounded-lg bg-surface-container-high/80 text-on-surface hover:text-primary hover:bg-surface-container-highest transition-all duration-300 backdrop-blur-md font-headline-sm text-headline-sm tracking-wide uppercase flex items-center gap-space-xs border border-surface-container-highest"
             >
-              <span>Contact Me</span>
+              <span>聯絡合作</span>
               <span className="material-symbols-outlined text-secondary">terminal</span>
             </button>
           </div>
@@ -99,14 +99,14 @@ export const WorkView: React.FC<WorkViewProps> = ({ onNavigate }) => {
             <div className="absolute top-space-md left-space-md z-20 flex flex-col gap-1 font-label-mono text-label-mono text-on-surface-variant/80 bg-surface-container-lowest/80 px-space-sm py-space-xs rounded-lg backdrop-blur-md pointer-events-none border border-surface-container-high">
               <div className="flex items-center gap-space-xs text-primary">
                 <span className="w-1.5 h-1.5 rounded-full bg-primary-container animate-pulse"></span>
-                <span>THREE.JS REALTIME VIEWPORT</span>
+                <span>THREE.JS 即時互動視窗</span>
               </div>
-              <span className="text-tertiary-fixed-dim">VERTICES: 1,420,800 • 60 FPS</span>
-              <span className="text-secondary">SHADER: KINETIC_REFRACTION_V2</span>
+              <span className="text-tertiary-fixed-dim">頂點數：1,420,800 • 60 FPS</span>
+              <span className="text-secondary">著色器：動態光學折射 V2</span>
             </div>
             <div className="absolute bottom-space-md right-space-md z-20 flex items-center gap-space-xs font-label-caps text-label-caps text-on-surface-variant/70 bg-surface-container-lowest/70 px-space-sm py-space-xs rounded backdrop-blur-md pointer-events-none">
               <span className="material-symbols-outlined text-sm text-primary">drag_pan</span>
-              <span>ORBIT / DRAG TO ROTATE SCULPTURE</span>
+              <span>拖曳滑鼠旋轉 3D 雕塑</span>
             </div>
 
             <HeroThreeScene />
@@ -117,7 +117,7 @@ export const WorkView: React.FC<WorkViewProps> = ({ onNavigate }) => {
             href="#featured-works"
             className="mt-space-lg flex flex-col items-center gap-space-xs text-on-surface-variant hover:text-primary transition-colors cursor-pointer group"
           >
-            <span className="font-label-caps text-label-caps tracking-widest uppercase">Scroll Down</span>
+            <span className="font-label-caps text-label-caps tracking-widest uppercase">向下捲動</span>
             <div className="w-5 h-9 rounded-full bg-surface-container-high flex justify-center pt-2 relative border border-surface-container-highest">
               <div className="w-1.5 h-2.5 rounded-full bg-primary-container animate-bounce"></div>
             </div>
@@ -132,19 +132,16 @@ export const WorkView: React.FC<WorkViewProps> = ({ onNavigate }) => {
           <div className="flex flex-col lg:flex-row lg:items-end justify-between gap-space-lg mb-space-xl">
             <div className="flex flex-col gap-space-xs">
               <div className="flex items-center gap-space-sm">
-                <span className="font-label-mono text-label-mono text-primary uppercase">CATALOG // 01</span>
+                <span className="font-label-mono text-label-mono text-primary uppercase">作品目錄 // 01</span>
                 <div className="h-1.5 w-12 bg-secondary-container"></div>
               </div>
               <div className="flex items-baseline gap-space-md flex-wrap">
                 <h2 className="font-headline-xl text-3xl md:text-headline-xl text-on-surface uppercase tracking-tight">
-                  FEATURED WORKS
+                  精選作品集
                 </h2>
-                <span className="font-headline-lg text-xl md:text-headline-lg text-on-surface-variant font-light">
-                  / 精選作品
-                </span>
               </div>
               <p className="font-body-md text-body-md text-on-surface-variant max-w-xl">
-                A curated portfolio spanning speculative 2D typography, high-precision cinematic 3D renders, algorithmic visual synthesis, and kinetic sequencing.
+                精選橫跨前衛 2D 字體排版、電影級高精度 3D 渲染、演算法視覺合成與動態影像編排之代表作品。
               </p>
             </div>
 
@@ -152,11 +149,11 @@ export const WorkView: React.FC<WorkViewProps> = ({ onNavigate }) => {
             <div className="flex flex-wrap items-center gap-space-xs bg-surface-container-low p-space-xs rounded-xl shadow-inner border border-surface-container-highest">
               {(
                 [
-                  { key: 'all', label: 'All (12)' },
-                  { key: '2d', label: '2D Design (平面/海報/品牌)' },
-                  { key: '3d', label: '3D Art (建模/材質/燈光)' },
-                  { key: 'digital', label: 'Digital Art (數位藝術/實驗)' },
-                  { key: 'motion', label: 'Motion Design (動態/特效)' },
+                  { key: 'all', label: '全部作品 (6)' },
+                  { key: '2d', label: '2D 設計（平面 / 海報 / 品牌）' },
+                  { key: '3d', label: '3D 藝術（建模 / 材質 / 燈光）' },
+                  { key: 'digital', label: '數位藝術（實驗創作）' },
+                  { key: 'motion', label: '動態設計（動態 / 特效）' },
                 ] as const
               ).map((btn) => {
                 const isActive = filter === btn.key;
@@ -202,7 +199,7 @@ export const WorkView: React.FC<WorkViewProps> = ({ onNavigate }) => {
                   <button
                     onClick={() => setActiveModalProject(project)}
                     className="absolute top-space-sm right-space-sm w-9 h-9 rounded-lg bg-surface-container-lowest/80 backdrop-blur-md flex items-center justify-center text-on-surface hover:text-primary transition-colors focus:outline-none"
-                    title="Fullscreen Preview"
+                    title="全螢幕預覽"
                   >
                     <span className="material-symbols-outlined text-sm">fullscreen</span>
                   </button>
@@ -245,7 +242,7 @@ export const WorkView: React.FC<WorkViewProps> = ({ onNavigate }) => {
                       }}
                       className="flex items-center justify-between text-on-surface group-hover:text-primary transition-colors font-headline-sm text-headline-sm text-left focus:outline-none"
                     >
-                      <span>View Project Case Study</span>
+                      <span>查看專案案例解析</span>
                       <span className="material-symbols-outlined transition-transform duration-300 group-hover:translate-x-1">
                         arrow_forward
                       </span>
@@ -264,10 +261,10 @@ export const WorkView: React.FC<WorkViewProps> = ({ onNavigate }) => {
               </div>
               <div className="flex flex-col">
                 <span className="font-headline-sm text-headline-sm text-on-surface">
-                  Seeking More Tailored Explorations?
+                  想探索更多客製化視覺方案？
                 </span>
                 <span className="font-body-md text-body-md text-on-surface-variant">
-                  Access complete breakdown decks, raw wireframes, and production 4K turnarounds.
+                  瀏覽完整專案拆解簡報、原始線框拓撲結構與 4K 成品展示。
                 </span>
               </div>
             </div>
@@ -278,7 +275,7 @@ export const WorkView: React.FC<WorkViewProps> = ({ onNavigate }) => {
               }}
               className="px-space-lg py-space-sm rounded-lg bg-surface-container-highest text-primary hover:bg-primary-container hover:text-on-primary-container transition-all duration-300 font-headline-sm text-headline-sm tracking-wide uppercase flex items-center gap-space-xs whitespace-nowrap"
             >
-              <span>Explore All Case Studies</span>
+              <span>探索所有案例解析</span>
               <span className="material-symbols-outlined">launch</span>
             </button>
           </div>

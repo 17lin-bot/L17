@@ -57,15 +57,15 @@ export const Turntable3D: React.FC = () => {
       <div className="w-full bg-surface-container-low/90 backdrop-blur-md px-space-md py-space-sm flex items-center justify-between text-on-surface-variant font-label-mono text-label-mono z-20 border-b border-surface-container-high/40">
         <div className="flex items-center gap-space-sm flex-wrap">
           <span className="w-2.5 h-2.5 rounded-full bg-primary animate-ping"></span>
-          <span className="text-on-surface font-bold uppercase">VIEWPORT: PERSPECTIVE (50MM)</span>
+          <span className="text-on-surface font-bold uppercase">檢視視角：透視鏡頭 (50MM)</span>
           <span className="text-outline">|</span>
-          <span>FPS: <strong className="text-primary">{fps}</strong></span>
+          <span>幀率：<strong className="text-primary">{fps}</strong></span>
           <span className="text-outline">|</span>
-          <span>VERTS: <strong className="text-on-surface">1,842,910</strong></span>
+          <span>頂點數：<strong className="text-on-surface">1,842,910</strong></span>
         </div>
         <div className="hidden sm:flex items-center gap-space-sm">
-          <span className="px-space-xs py-0.5 rounded bg-surface-container-highest text-on-surface">SHADING: PBR METALLIC-ROUGH</span>
-          <span className="px-space-xs py-0.5 rounded bg-surface-container-highest text-on-surface">AA: FXAA 4X</span>
+          <span className="px-space-xs py-0.5 rounded bg-surface-container-highest text-on-surface">著色模式：PBR 金屬粗糙度</span>
+          <span className="px-space-xs py-0.5 rounded bg-surface-container-highest text-on-surface">抗鋸齒：FXAA 4X</span>
         </div>
       </div>
 
@@ -104,7 +104,7 @@ export const Turntable3D: React.FC = () => {
             1
           </div>
           <div className="bg-surface-container-highest/90 backdrop-blur-md px-space-sm py-space-xs rounded text-on-surface font-label-mono text-label-mono shadow-md opacity-0 group-hover:opacity-100 transition-opacity">
-            Flying Tourbillon Cage (Grade 5 Ti)
+            陀飛輪飛行框架（五級鈦金屬）
           </div>
         </div>
 
@@ -114,7 +114,7 @@ export const Turntable3D: React.FC = () => {
             2
           </div>
           <div className="bg-surface-container-highest/90 backdrop-blur-md px-space-sm py-space-xs rounded text-on-surface font-label-mono text-label-mono shadow-md opacity-0 group-hover:opacity-100 transition-opacity">
-            Sapphire Planetary Ring Gear
+            藍寶石行星環形齒輪
           </div>
         </div>
       </div>
@@ -128,10 +128,10 @@ export const Turntable3D: React.FC = () => {
               ? 'bg-primary-container text-on-primary-container'
               : 'bg-surface-container-highest hover:bg-surface-container text-on-surface'
           }`}
-          title="Toggle Auto-Orbit"
+          title="切換自動旋轉"
         >
           <span className="material-symbols-outlined text-sm">360</span>
-          <span>{isAutoOrbit ? 'AUTO-ORBIT: ON' : 'AUTO-ORBIT: PAUSED'}</span>
+          <span>{isAutoOrbit ? '自動旋轉：開啟' : '自動旋轉：暫停'}</span>
         </button>
 
         <div className="h-4 w-px bg-surface-container-highest"></div>
@@ -143,10 +143,10 @@ export const Turntable3D: React.FC = () => {
               ? 'bg-secondary-container text-on-secondary-container'
               : 'bg-surface-container-highest hover:bg-surface-container text-on-surface'
           }`}
-          title="Toggle Wireframe Mode"
+          title="切換線框模式"
         >
           <span className="material-symbols-outlined text-sm">grid_4x4</span>
-          <span>WIREFRAME</span>
+          <span>線框模式</span>
         </button>
 
         <div className="h-4 w-px bg-surface-container-highest"></div>
@@ -154,7 +154,7 @@ export const Turntable3D: React.FC = () => {
         <button
           onClick={() => setScale((prev) => Math.min(prev + 0.15, 2.2))}
           className="w-8 h-8 rounded-full bg-surface-container-highest hover:bg-surface-container text-on-surface flex items-center justify-center transition-colors"
-          title="Zoom In"
+          title="放大"
         >
           <span className="material-symbols-outlined text-sm">add</span>
         </button>
@@ -162,7 +162,7 @@ export const Turntable3D: React.FC = () => {
         <button
           onClick={() => setScale((prev) => Math.max(prev - 0.15, 0.7))}
           className="w-8 h-8 rounded-full bg-surface-container-highest hover:bg-surface-container text-on-surface flex items-center justify-center transition-colors"
-          title="Zoom Out"
+          title="縮小"
         >
           <span className="material-symbols-outlined text-sm">remove</span>
         </button>
@@ -173,7 +173,7 @@ export const Turntable3D: React.FC = () => {
             setRotation(0);
           }}
           className="w-8 h-8 rounded-full bg-surface-container-highest hover:bg-surface-container text-on-surface flex items-center justify-center transition-colors"
-          title="Reset View"
+          title="重設視角"
         >
           <span className="material-symbols-outlined text-sm">restart_alt</span>
         </button>

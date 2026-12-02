@@ -9,7 +9,7 @@ export const Footer: React.FC = () => {
             林毓庭 LIN
           </span>
           <p className="font-label-mono text-label-mono text-on-surface-variant">
-            © 2024 林毓庭 LIN. All digital assets &amp; 3D entities reserved.
+            © 2024 林毓庭 LIN. 保留所有數位資產與 3D 創作版權。
           </p>
         </div>
         <div className="flex flex-wrap items-center justify-center gap-space-lg">

@@ -54,15 +54,15 @@ export const ComparisonSlider: React.FC = () => {
       <div className="flex flex-col md:flex-row md:items-end justify-between gap-space-md">
         <div>
           <span className="font-label-mono text-label-mono text-primary uppercase">
-            05 // INTERACTIVE INSPECTION
+            05 // 互動式細節檢視
           </span>
           <h3 className="font-headline-lg text-headline-lg text-on-surface uppercase mt-space-xs">
-            WIREFRAME CLAY VS. FINAL RAYTRACED SHADER
+            線框素模網格 VS. 終端光線追蹤著色
           </h3>
         </div>
         <div className="flex items-center gap-space-xs text-on-surface-variant font-label-mono text-label-mono">
           <span className="material-symbols-outlined text-primary-fixed-dim text-sm">swipe</span>
-          <span>DRAG SLIDER HORIZONTALLY TO COMPARE</span>
+          <span>左右拖曳滑桿進行即時對比</span>
         </div>
       </div>
 
@@ -87,7 +87,7 @@ export const ComparisonSlider: React.FC = () => {
           }}
         >
           <div className="absolute top-space-md right-space-md bg-surface-container-lowest/80 px-space-md py-space-xs rounded-full font-label-caps text-label-caps text-primary shadow-md backdrop-blur-md">
-            FINAL RAYTRACED (OCTANE X)
+            終端光線追蹤渲染 (OCTANE X)
           </div>
         </div>
 
@@ -104,7 +104,7 @@ export const ComparisonSlider: React.FC = () => {
             }}
           >
             <div className="absolute top-space-md left-space-md bg-surface-container-lowest/80 px-space-md py-space-xs rounded-full font-label-caps text-label-caps text-secondary shadow-md backdrop-blur-md">
-              WIREFRAME CLAY TOPOLOGY
+              線框素模拓撲結構
             </div>
           </div>
         </div>
@@ -123,14 +123,14 @@ export const ComparisonSlider: React.FC = () => {
       {/* Telemetry Bar */}
       <div className="w-full bg-surface-container-high p-space-sm rounded-lg flex flex-wrap items-center justify-between gap-space-sm font-label-mono text-label-mono text-on-surface-variant">
         <div className="flex items-center gap-space-md">
-          <span>GEOMETRY: <strong className="text-on-surface">SUB-D QUAD MESH</strong></span>
+          <span>幾何結構：<strong className="text-on-surface">Sub-D 四邊面網格</strong></span>
           <span className="w-1 h-1 rounded-full bg-outline"></span>
-          <span>SAMPLES: <strong className="text-on-surface">16,384 SPP</strong></span>
+          <span>取樣數：<strong className="text-on-surface">16,384 SPP</strong></span>
           <span className="w-1 h-1 rounded-full bg-outline"></span>
-          <span>DENOISER: <strong className="text-on-surface">OCTANE SPECTRAL AI</strong></span>
+          <span>降噪引擎：<strong className="text-on-surface">Octane 光譜 AI</strong></span>
         </div>
         <div className="text-primary font-bold">
-          CONVERGENCE: 99.89%
+          收斂精準度：99.89%
         </div>
       </div>
     </div>
